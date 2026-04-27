@@ -32,8 +32,8 @@ Dataset: XOR (dataset_3)
 Polynomial d=3 showed competitive performance with RBF, demonstrating that higher-degree polynomials can capture non-linear boundaries.
 3. Computational Cost: RBF kernel required significantly more time (~380s) compared to linear/poly kernels (~7s) due to Gram matrix computation. 
 
-## Part 2: Kernel K-means Clustering
-Configuration
+### Part 2: Kernel K-means Clustering
+Configuration:
 
 + Clusters (k): 2 (matching binary labels)
 + Initialization: K-means++ style
@@ -43,7 +43,7 @@ Configuration
 2. Standard K-means failed as expected due to linear decision boundaries in original feature space.
 3. Cluster-label mapping via Hungarian algorithm ensured fair evaluation against ground truth.
 
-## Part 3: Linear Regression with Regularization
+### Part 3: Linear Regression with Regularization
 
 
 Dataset: Diabetes (UCI)
